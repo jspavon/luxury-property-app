@@ -1,7 +1,21 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+
+  images: {
+    domains: [
+      'img.jamesedition.com',
+    ],
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'img.jamesedition.com',
+        port: '',
+        pathname: '/**',
+      },
+    ],
+  },
 };
 
-export default nextConfig;
+module.exports = nextConfig;
+//export default nextConfig;
